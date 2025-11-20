@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "Classic Parada T-Shirt",
+    "price": "25.00",
+    "imageUrl": "https://placehold.co/300x200.png",
+    "description": "A timeless classic."
+  },
+  {
+    "id": "2",
+    "name": "Leather Wallet",
+    "price": "50.00",
+    "imageUrl": "https://placehold.co/300x200.png",
+    "description": "Genuine leather."
+  },
+  {
+    "id": "f650bbda-bb4c-4edd-aa47-97824ca853bb",
+    "name": "bluthoe",
+    "price": "62.25",
+    "imageUrl": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/28307204/2024/3/16/f66ebf8c-6020-40c6-9275-08c18f4188371710576272100Speakers1.jpg",
+    "description": "asdfasdfasdf"
+  },
+  {
+    "id": "035cea63-b7c0-4636-aec4-7577d81f56f2",
+    "name": "new produtc",
+    "price": "8799",
+    "imageUrl": "https://x.imastudent.com/content/0025410_sony-ecm-w2bt-camera-mount-digital-bluetooth-wireless-microphone-system-for-sony-cameras_500.jpeg",
+    "description": "sony bluetooth mic"
+  }
+]

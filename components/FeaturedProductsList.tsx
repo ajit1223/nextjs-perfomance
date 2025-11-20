@@ -1,34 +1,11 @@
-import { features } from "process";
 import ProductCard from "./ProductCard";
+// import { products } from "@/utils/ProductData";
+import { Product } from "@/utils/ProductData";
+import { getProducts } from "@/app/lib/db";
 
 async function getFeaturedProducts(): Promise<Product[]> {
-  const featuredProducts = [
-    {
-      id: "1",
-      name: "Classic T-Shirt",
-      price: "$25.00",
-      imageUrl: "https://placehold.co/300x200.png",
-    },
-    {
-      id: "2",
-      name: "Leather Wallet",
-      price: "$50.00",
-      imageUrl: "https://placehold.co/300x200.png",
-    },
-    {
-      id: "3",
-      name: "Canvas Backpack",
-      price: "$75.00",
-      imageUrl: "https://placehold.co/300x200.png",
-    },
-     {
-      id: "4",
-      name: "Portronics mics",
-      price: "$75.00",
-      imageUrl: "https://placehold.co/300x200.png",
-    },
-  ];
-  await new Promise((resolve) => setTimeout(resolve, 1000));
+  const featuredProducts = await getProducts();
+  await new Promise((resolve) => setTimeout(resolve, 3000));
   return featuredProducts;
 }
 

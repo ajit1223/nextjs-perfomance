@@ -6,6 +6,7 @@ type Product = {
   name: string;
   price: string;
   imageUrl: string;
+  description: string;
 };
 
 const ProductCard = ({ product }: { product: Product }) => {
@@ -20,6 +21,7 @@ const ProductCard = ({ product }: { product: Product }) => {
       />
       <h3 className="text-xl font-semibold mb-2">{product.name}</h3>
       <p className="text-lg text-gray-700">{product.price}</p>
+      <p className="text-lg text-amber-50">{product.description}</p>
     </div>
   );
 };
